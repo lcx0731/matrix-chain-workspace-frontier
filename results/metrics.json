@@ -1,0 +1,1958 @@
+{
+  "data": "Synthetic shapes and seeded Gaussian arrays; no external data or throughput measurements",
+  "seed": 20261222,
+  "model": "Resident input payload excluded; fresh internal outputs including final output; serial depth-first execution",
+  "cases": [
+    {
+      "case_id": 0,
+      "dimensions": [
+        5,
+        64,
+        12,
+        48,
+        8,
+        5,
+        3
+      ],
+      "input_elements": 2103,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 6264,
+          "peak_workspace_elements": 228,
+          "peak_workspace_bytes_float64": 1824,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 15
+        },
+        {
+          "scalar_multiplications": 7020,
+          "peak_workspace_elements": 180,
+          "peak_workspace_bytes_float64": 1440,
+          "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+          "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))",
+          "normalized_max_abs_numpy_discrepancy": 2.446638259033053e-16,
+          "final_workspace_elements": 15
+        },
+        {
+          "scalar_multiplications": 9036,
+          "peak_workspace_elements": 156,
+          "peak_workspace_bytes_float64": 1248,
+          "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+          "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 5.708822604410457e-16,
+          "final_workspace_elements": 15
+        }
+      ]
+    },
+    {
+      "case_id": 1,
+      "dimensions": [
+        48,
+        8,
+        3,
+        64,
+        8,
+        48,
+        64
+      ],
+      "input_elements": 4568,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 22272,
+          "peak_workspace_elements": 3408,
+          "peak_workspace_bytes_float64": 27264,
+          "expression": "((A0 @ A1) @ (((A2 @ A3) @ A4) @ A5))",
+          "schedule": "L(L(A0 @ A1) @ L(L(L(A2 @ A3) @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 3072
+        }
+      ]
+    },
+    {
+      "case_id": 2,
+      "dimensions": [
+        64,
+        5,
+        32,
+        3,
+        5,
+        20,
+        5
+      ],
+      "input_elements": 791,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 2730,
+          "peak_workspace_elements": 345,
+          "peak_workspace_bytes_float64": 2760,
+          "expression": "(A0 @ ((A1 @ A2) @ (A3 @ (A4 @ A5))))",
+          "schedule": "L(A0 @ L(L(A1 @ A2) @ L(A3 @ L(A4 @ A5))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 320
+        }
+      ]
+    },
+    {
+      "case_id": 3,
+      "dimensions": [
+        48,
+        8,
+        3,
+        2,
+        32,
+        3,
+        8
+      ],
+      "input_elements": 598,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 1824,
+          "peak_workspace_elements": 496,
+          "peak_workspace_bytes_float64": 3968,
+          "expression": "((A0 @ (A1 @ A2)) @ ((A3 @ A4) @ A5))",
+          "schedule": "L(L(A0 @ L(A1 @ A2)) @ L(L(A3 @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 384
+        },
+        {
+          "scalar_multiplications": 3488,
+          "peak_workspace_elements": 448,
+          "peak_workspace_bytes_float64": 3584,
+          "expression": "(A0 @ ((A1 @ A2) @ ((A3 @ A4) @ A5)))",
+          "schedule": "L(A0 @ L(L(A1 @ A2) @ L(L(A3 @ A4) @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 2.294244092288201e-16,
+          "final_workspace_elements": 384
+        }
+      ]
+    },
+    {
+      "case_id": 4,
+      "dimensions": [
+        5,
+        3,
+        5,
+        48,
+        20,
+        12,
+        3
+      ],
+      "input_elements": 1506,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 4410,
+          "peak_workspace_elements": 204,
+          "peak_workspace_bytes_float64": 1632,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 15
+        },
+        {
+          "scalar_multiplications": 5910,
+          "peak_workspace_elements": 175,
+          "peak_workspace_bytes_float64": 1400,
+          "expression": "(A0 @ (A1 @ ((A2 @ A3) @ (A4 @ A5))))",
+          "schedule": "L(A0 @ L(A1 @ L(L(A2 @ A3) @ L(A4 @ A5))))",
+          "normalized_max_abs_numpy_discrepancy": 3.191891195797325e-16,
+          "final_workspace_elements": 15
+        },
+        {
+          "scalar_multiplications": 5973,
+          "peak_workspace_elements": 160,
+          "peak_workspace_bytes_float64": 1280,
+          "expression": "(A0 @ (((A1 @ (A2 @ A3)) @ A4) @ A5))",
+          "schedule": "L(A0 @ L(L(L(A1 @ L(A2 @ A3)) @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 4.0245584642661925e-16,
+          "final_workspace_elements": 15
+        }
+      ]
+    },
+    {
+      "case_id": 5,
+      "dimensions": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        64,
+        3
+      ],
+      "input_elements": 338,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 430,
+          "peak_workspace_elements": 16,
+          "peak_workspace_bytes_float64": 128,
+          "expression": "(A0 @ ((A1 @ (A2 @ A3)) @ (A4 @ A5)))",
+          "schedule": "L(A0 @ L(L(A1 @ L(A2 @ A3)) @ L(A4 @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 9
+        },
+        {
+          "scalar_multiplications": 438,
+          "peak_workspace_elements": 15,
+          "peak_workspace_bytes_float64": 120,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 5.204170427930421e-17,
+          "final_workspace_elements": 9
+        }
+      ]
+    },
+    {
+      "case_id": 6,
+      "dimensions": [
+        3,
+        3,
+        64,
+        64,
+        48,
+        32,
+        8
+      ],
+      "input_elements": 9161,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 26952,
+          "peak_workspace_elements": 336,
+          "peak_workspace_bytes_float64": 2688,
+          "expression": "(A0 @ ((((A1 @ A2) @ A3) @ A4) @ A5))",
+          "schedule": "L(A0 @ L(L(L(L(A1 @ A2) @ A3) @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 24
+        }
+      ]
+    },
+    {
+      "case_id": 7,
+      "dimensions": [
+        32,
+        8,
+        32,
+        64,
+        2,
+        3,
+        2
+      ],
+      "input_elements": 2700,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 5164,
+          "peak_workspace_elements": 80,
+          "peak_workspace_bytes_float64": 640,
+          "expression": "(A0 @ ((A1 @ (A2 @ A3)) @ (A4 @ A5)))",
+          "schedule": "L(A0 @ L(L(A1 @ L(A2 @ A3)) @ L(A4 @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 64
+        }
+      ]
+    },
+    {
+      "case_id": 8,
+      "dimensions": [
+        5,
+        2,
+        2,
+        64,
+        64,
+        12,
+        5
+      ],
+      "input_elements": 5066,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 9918,
+          "peak_workspace_elements": 152,
+          "peak_workspace_bytes_float64": 1216,
+          "expression": "(A0 @ (A1 @ (((A2 @ A3) @ A4) @ A5)))",
+          "schedule": "L(A0 @ L(A1 @ L(L(L(A2 @ A3) @ A4) @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 25
+        }
+      ]
+    },
+    {
+      "case_id": 9,
+      "dimensions": [
+        64,
+        48,
+        48,
+        3,
+        3,
+        2,
+        64
+      ],
+      "input_elements": 5663,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 19250,
+          "peak_workspace_elements": 4224,
+          "peak_workspace_bytes_float64": 33792,
+          "expression": "((A0 @ (A1 @ (A2 @ (A3 @ A4)))) @ A5)",
+          "schedule": "L(L(A0 @ L(A1 @ L(A2 @ L(A3 @ A4)))) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 4096
+        }
+      ]
+    },
+    {
+      "case_id": 10,
+      "dimensions": [
+        2,
+        48,
+        2,
+        48,
+        48,
+        32,
+        5
+      ],
+      "input_elements": 4288,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 8212,
+          "peak_workspace_elements": 160,
+          "peak_workspace_bytes_float64": 1280,
+          "expression": "((A0 @ A1) @ (((A2 @ A3) @ A4) @ A5))",
+          "schedule": "R(L(A0 @ A1) @ L(L(L(A2 @ A3) @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 10
+        }
+      ]
+    },
+    {
+      "case_id": 11,
+      "dimensions": [
+        3,
+        32,
+        48,
+        32,
+        3,
+        8,
+        2
+      ],
+      "input_elements": 3304,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 6576,
+          "peak_workspace_elements": 160,
+          "peak_workspace_bytes_float64": 1280,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 6
+        }
+      ]
+    },
+    {
+      "case_id": 12,
+      "dimensions": [
+        32,
+        3,
+        5,
+        32,
+        8,
+        2,
+        20
+      ],
+      "input_elements": 583,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 2334,
+          "peak_workspace_elements": 704,
+          "peak_workspace_bytes_float64": 5632,
+          "expression": "((A0 @ (A1 @ (A2 @ (A3 @ A4)))) @ A5)",
+          "schedule": "L(L(A0 @ L(A1 @ L(A2 @ L(A3 @ A4)))) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 640
+        },
+        {
+          "scalar_multiplications": 2902,
+          "peak_workspace_elements": 700,
+          "peak_workspace_bytes_float64": 5600,
+          "expression": "(A0 @ ((A1 @ (A2 @ (A3 @ A4))) @ A5))",
+          "schedule": "L(A0 @ L(L(A1 @ L(A2 @ L(A3 @ A4))) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 1.1102230246251565e-16,
+          "final_workspace_elements": 640
+        }
+      ]
+    },
+    {
+      "case_id": 13,
+      "dimensions": [
+        5,
+        12,
+        8,
+        64,
+        5,
+        5,
+        8
+      ],
+      "input_elements": 1053,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 3565,
+          "peak_workspace_elements": 105,
+          "peak_workspace_bytes_float64": 840,
+          "expression": "((((A0 @ A1) @ (A2 @ A3)) @ A4) @ A5)",
+          "schedule": "L(L(L(L(A0 @ A1) @ L(A2 @ A3)) @ A4) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 40
+        },
+        {
+          "scalar_multiplications": 3665,
+          "peak_workspace_elements": 100,
+          "peak_workspace_bytes_float64": 800,
+          "expression": "(((A0 @ (A1 @ (A2 @ A3))) @ A4) @ A5)",
+          "schedule": "L(L(L(A0 @ L(A1 @ L(A2 @ A3))) @ A4) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 7.561349130705657e-17,
+          "final_workspace_elements": 40
+        }
+      ]
+    },
+    {
+      "case_id": 14,
+      "dimensions": [
+        8,
+        32,
+        20,
+        3,
+        8,
+        20,
+        12
+      ],
+      "input_elements": 1380,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 4176,
+          "peak_workspace_elements": 156,
+          "peak_workspace_bytes_float64": 1248,
+          "expression": "((A0 @ (A1 @ A2)) @ ((A3 @ A4) @ A5))",
+          "schedule": "L(L(A0 @ L(A1 @ A2)) @ L(L(A3 @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 96
+        }
+      ]
+    },
+    {
+      "case_id": 15,
+      "dimensions": [
+        48,
+        48,
+        20,
+        8,
+        12,
+        64,
+        12
+      ],
+      "input_elements": 5056,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 41088,
+          "peak_workspace_elements": 1056,
+          "peak_workspace_bytes_float64": 8448,
+          "expression": "((A0 @ (A1 @ A2)) @ (A3 @ (A4 @ A5)))",
+          "schedule": "L(L(A0 @ L(A1 @ A2)) @ L(A3 @ L(A4 @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 576
+        }
+      ]
+    },
+    {
+      "case_id": 16,
+      "dimensions": [
+        3,
+        32,
+        48,
+        20,
+        32,
+        8,
+        20
+      ],
+      "input_elements": 3648,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 10656,
+          "peak_workspace_elements": 204,
+          "peak_workspace_bytes_float64": 1632,
+          "expression": "(((((A0 @ A1) @ A2) @ A3) @ A4) @ A5)",
+          "schedule": "L(L(L(L(L(A0 @ A1) @ A2) @ A3) @ A4) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 60
+        }
+      ]
+    },
+    {
+      "case_id": 17,
+      "dimensions": [
+        5,
+        12,
+        3,
+        3,
+        20,
+        3,
+        32
+      ],
+      "input_elements": 321,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 912,
+          "peak_workspace_elements": 175,
+          "peak_workspace_bytes_float64": 1400,
+          "expression": "(((A0 @ A1) @ (A2 @ (A3 @ A4))) @ A5)",
+          "schedule": "L(L(L(A0 @ A1) @ L(A2 @ L(A3 @ A4))) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 160
+        }
+      ]
+    },
+    {
+      "case_id": 18,
+      "dimensions": [
+        2,
+        3,
+        5,
+        8,
+        64,
+        48,
+        8
+      ],
+      "input_elements": 4029,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 8046,
+          "peak_workspace_elements": 224,
+          "peak_workspace_bytes_float64": 1792,
+          "expression": "(((((A0 @ A1) @ A2) @ A3) @ A4) @ A5)",
+          "schedule": "L(L(L(L(L(A0 @ A1) @ A2) @ A3) @ A4) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 16
+        }
+      ]
+    },
+    {
+      "case_id": 19,
+      "dimensions": [
+        5,
+        8,
+        20,
+        64,
+        8,
+        64,
+        5
+      ],
+      "input_elements": 2824,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 12520,
+          "peak_workspace_elements": 420,
+          "peak_workspace_bytes_float64": 3360,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 25
+        },
+        {
+          "scalar_multiplications": 14600,
+          "peak_workspace_elements": 224,
+          "peak_workspace_bytes_float64": 1792,
+          "expression": "(A0 @ ((A1 @ (A2 @ A3)) @ (A4 @ A5)))",
+          "schedule": "L(A0 @ L(L(A1 @ L(A2 @ A3)) @ L(A4 @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 3.3306690738754696e-16,
+          "final_workspace_elements": 25
+        }
+      ]
+    },
+    {
+      "case_id": 20,
+      "dimensions": [
+        20,
+        48,
+        64,
+        5,
+        12,
+        12,
+        3
+      ],
+      "input_elements": 4592,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 13668,
+          "peak_workspace_elements": 336,
+          "peak_workspace_bytes_float64": 2688,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 60
+        }
+      ]
+    },
+    {
+      "case_id": 21,
+      "dimensions": [
+        8,
+        32,
+        5,
+        3,
+        20,
+        20,
+        5
+      ],
+      "input_elements": 991,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 2868,
+          "peak_workspace_elements": 120,
+          "peak_workspace_bytes_float64": 960,
+          "expression": "((A0 @ (A1 @ A2)) @ ((A3 @ A4) @ A5))",
+          "schedule": "L(L(A0 @ L(A1 @ A2)) @ L(L(A3 @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 40
+        },
+        {
+          "scalar_multiplications": 3020,
+          "peak_workspace_elements": 79,
+          "peak_workspace_bytes_float64": 632,
+          "expression": "(((A0 @ A1) @ A2) @ ((A3 @ A4) @ A5))",
+          "schedule": "R(L(L(A0 @ A1) @ A2) @ L(L(A3 @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 1.5856798466279803e-16,
+          "final_workspace_elements": 40
+        }
+      ]
+    },
+    {
+      "case_id": 22,
+      "dimensions": [
+        2,
+        3,
+        5,
+        20,
+        48,
+        8,
+        2
+      ],
+      "input_elements": 1481,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 2930,
+          "peak_workspace_elements": 136,
+          "peak_workspace_bytes_float64": 1088,
+          "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+          "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 4
+        }
+      ]
+    },
+    {
+      "case_id": 23,
+      "dimensions": [
+        8,
+        3,
+        64,
+        2,
+        48,
+        48,
+        12
+      ],
+      "input_elements": 3320,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 6384,
+          "peak_workspace_elements": 136,
+          "peak_workspace_bytes_float64": 1088,
+          "expression": "((A0 @ (A1 @ A2)) @ ((A3 @ A4) @ A5))",
+          "schedule": "L(L(A0 @ L(A1 @ A2)) @ L(L(A3 @ A4) @ A5))",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 96
+        },
+        {
+          "scalar_multiplications": 6504,
+          "peak_workspace_elements": 132,
+          "peak_workspace_bytes_float64": 1056,
+          "expression": "(A0 @ ((A1 @ A2) @ ((A3 @ A4) @ A5)))",
+          "schedule": "L(A0 @ R(L(A1 @ A2) @ L(L(A3 @ A4) @ A5)))",
+          "normalized_max_abs_numpy_discrepancy": 1.1102230246251565e-16,
+          "final_workspace_elements": 96
+        }
+      ]
+    },
+    {
+      "case_id": 24,
+      "dimensions": [
+        3,
+        5,
+        5,
+        12,
+        32,
+        48,
+        32
+      ],
+      "input_elements": 3556,
+      "enumerated_schedules": 1344,
+      "frontier": [
+        {
+          "scalar_multiplications": 10623,
+          "peak_workspace_elements": 240,
+          "peak_workspace_bytes_float64": 1920,
+          "expression": "(((((A0 @ A1) @ A2) @ A3) @ A4) @ A5)",
+          "schedule": "L(L(L(L(L(A0 @ A1) @ A2) @ A3) @ A4) @ A5)",
+          "normalized_max_abs_numpy_discrepancy": 0.0,
+          "final_workspace_elements": 96
+        }
+      ]
+    }
+  ],
+  "featured_all_schedule_objective_pairs": [
+    [
+      6264,
+      228
+    ],
+    [
+      7020,
+      180
+    ],
+    [
+      7020,
+      240
+    ],
+    [
+      7632,
+      384
+    ],
+    [
+      8244,
+      300
+    ],
+    [
+      8280,
+      228
+    ],
+    [
+      8388,
+      384
+    ],
+    [
+      8388,
+      444
+    ],
+    [
+      8532,
+      228
+    ],
+    [
+      8712,
+      408
+    ],
+    [
+      8712,
+      444
+    ],
+    [
+      8880,
+      300
+    ],
+    [
+      8880,
+      324
+    ],
+    [
+      8915,
+      300
+    ],
+    [
+      9000,
+      300
+    ],
+    [
+      9000,
+      360
+    ],
+    [
+      9015,
+      300
+    ],
+    [
+      9015,
+      360
+    ],
+    [
+      9036,
+      156
+    ],
+    [
+      9036,
+      216
+    ],
+    [
+      9168,
+      196
+    ],
+    [
+      9168,
+      220
+    ],
+    [
+      9203,
+      196
+    ],
+    [
+      9288,
+      156
+    ],
+    [
+      9288,
+      216
+    ],
+    [
+      9303,
+      156
+    ],
+    [
+      9303,
+      216
+    ],
+    [
+      9915,
+      505
+    ],
+    [
+      9915,
+      540
+    ],
+    [
+      10080,
+      444
+    ],
+    [
+      10080,
+      624
+    ],
+    [
+      10315,
+      380
+    ],
+    [
+      10560,
+      512
+    ],
+    [
+      10603,
+      380
+    ],
+    [
+      10848,
+      512
+    ],
+    [
+      13368,
+      728
+    ],
+    [
+      13552,
+      608
+    ],
+    [
+      13552,
+      632
+    ],
+    [
+      13587,
+      608
+    ],
+    [
+      14987,
+      832
+    ],
+    [
+      15232,
+      832
+    ],
+    [
+      48312,
+      3408
+    ],
+    [
+      49680,
+      3408
+    ],
+    [
+      49680,
+      3456
+    ],
+    [
+      54216,
+      3312
+    ],
+    [
+      54216,
+      3456
+    ],
+    [
+      54384,
+      3312
+    ],
+    [
+      54384,
+      3336
+    ],
+    [
+      54419,
+      3312
+    ],
+    [
+      55419,
+      3312
+    ],
+    [
+      55419,
+      3552
+    ],
+    [
+      55584,
+      3312
+    ],
+    [
+      55584,
+      3456
+    ],
+    [
+      55819,
+      3632
+    ],
+    [
+      56064,
+      3632
+    ],
+    [
+      64056,
+      3584
+    ],
+    [
+      64056,
+      3608
+    ],
+    [
+      64240,
+      3584
+    ],
+    [
+      64240,
+      3608
+    ],
+    [
+      64275,
+      3584
+    ],
+    [
+      65675,
+      3584
+    ],
+    [
+      65920,
+      3584
+    ]
+  ],
+  "budget_sweep": [
+    {
+      "budget_elements": 150,
+      "feasible": false
+    },
+    {
+      "budget_elements": 151,
+      "feasible": false
+    },
+    {
+      "budget_elements": 152,
+      "feasible": false
+    },
+    {
+      "budget_elements": 153,
+      "feasible": false
+    },
+    {
+      "budget_elements": 154,
+      "feasible": false
+    },
+    {
+      "budget_elements": 155,
+      "feasible": false
+    },
+    {
+      "budget_elements": 156,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 157,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 158,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 159,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 160,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 161,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 162,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 163,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 164,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 165,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 166,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 167,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 168,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 169,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 170,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 171,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 172,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 173,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 174,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 175,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 176,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 177,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 178,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 179,
+      "feasible": true,
+      "scalar_multiplications": 9036,
+      "peak_workspace_elements": 156,
+      "peak_workspace_bytes_float64": 1248,
+      "expression": "((A0 @ A1) @ ((A2 @ A3) @ (A4 @ A5)))",
+      "schedule": "R(L(A0 @ A1) @ L(L(A2 @ A3) @ L(A4 @ A5)))"
+    },
+    {
+      "budget_elements": 180,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 181,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 182,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 183,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 184,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 185,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 186,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 187,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 188,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 189,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 190,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 191,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 192,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 193,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 194,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 195,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 196,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 197,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 198,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 199,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 200,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 201,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 202,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 203,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 204,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 205,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 206,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 207,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 208,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 209,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 210,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 211,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 212,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 213,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 214,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 215,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 216,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 217,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 218,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 219,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 220,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 221,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 222,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 223,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 224,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 225,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 226,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 227,
+      "feasible": true,
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))"
+    },
+    {
+      "budget_elements": 228,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 229,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 230,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 231,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 232,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 233,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 234,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 235,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 236,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 237,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 238,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 239,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 240,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 241,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 242,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 243,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 244,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    },
+    {
+      "budget_elements": 245,
+      "feasible": true,
+      "scalar_multiplications": 6264,
+      "peak_workspace_elements": 228,
+      "peak_workspace_bytes_float64": 1824,
+      "expression": "(A0 @ (A1 @ (A2 @ (A3 @ (A4 @ A5)))))",
+      "schedule": "L(A0 @ L(A1 @ L(A2 @ L(A3 @ L(A4 @ A5)))))"
+    }
+  ],
+  "evaluation_order": {
+    "left_first": {
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 240,
+      "peak_workspace_bytes_float64": 1920,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "L(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))",
+      "events": [
+        {
+          "kind": "allocate",
+          "label": "0:2",
+          "elements": 60,
+          "live_elements": 60
+        },
+        {
+          "kind": "allocate",
+          "label": "4:6",
+          "elements": 24,
+          "live_elements": 84
+        },
+        {
+          "kind": "allocate",
+          "label": "3:6",
+          "elements": 144,
+          "live_elements": 228
+        },
+        {
+          "kind": "release",
+          "label": "4:6",
+          "elements": 24,
+          "live_elements": 204
+        },
+        {
+          "kind": "allocate",
+          "label": "2:6",
+          "elements": 36,
+          "live_elements": 240
+        },
+        {
+          "kind": "release",
+          "label": "3:6",
+          "elements": 144,
+          "live_elements": 96
+        },
+        {
+          "kind": "allocate",
+          "label": "0:6",
+          "elements": 15,
+          "live_elements": 111
+        },
+        {
+          "kind": "release",
+          "label": "0:2",
+          "elements": 60,
+          "live_elements": 51
+        },
+        {
+          "kind": "release",
+          "label": "2:6",
+          "elements": 36,
+          "live_elements": 15
+        }
+      ]
+    },
+    "right_first": {
+      "scalar_multiplications": 7020,
+      "peak_workspace_elements": 180,
+      "peak_workspace_bytes_float64": 1440,
+      "expression": "((A0 @ A1) @ (A2 @ (A3 @ (A4 @ A5))))",
+      "schedule": "R(L(A0 @ A1) @ L(A2 @ L(A3 @ L(A4 @ A5))))",
+      "events": [
+        {
+          "kind": "allocate",
+          "label": "4:6",
+          "elements": 24,
+          "live_elements": 24
+        },
+        {
+          "kind": "allocate",
+          "label": "3:6",
+          "elements": 144,
+          "live_elements": 168
+        },
+        {
+          "kind": "release",
+          "label": "4:6",
+          "elements": 24,
+          "live_elements": 144
+        },
+        {
+          "kind": "allocate",
+          "label": "2:6",
+          "elements": 36,
+          "live_elements": 180
+        },
+        {
+          "kind": "release",
+          "label": "3:6",
+          "elements": 144,
+          "live_elements": 36
+        },
+        {
+          "kind": "allocate",
+          "label": "0:2",
+          "elements": 60,
+          "live_elements": 96
+        },
+        {
+          "kind": "allocate",
+          "label": "0:6",
+          "elements": 15,
+          "live_elements": 111
+        },
+        {
+          "kind": "release",
+          "label": "0:2",
+          "elements": 60,
+          "live_elements": 51
+        },
+        {
+          "kind": "release",
+          "label": "2:6",
+          "elements": 36,
+          "live_elements": 15
+        }
+      ]
+    }
+  },
+  "numerical_limit": {
+    "left_overflowed": true,
+    "right_result": 1e+200,
+    "both_scalar_multiplications": 2,
+    "both_peak_workspace_elements": 2
+  },
+  "summary": {
+    "chain_cases": 25,
+    "exhaustively_measured_schedules": 33600,
+    "executed_frontier_plans": 36,
+    "cases_with_cost_workspace_tradeoff": 9,
+    "maximum_normalized_numpy_discrepancy": 5.708822604410457e-16
+  }
+}
